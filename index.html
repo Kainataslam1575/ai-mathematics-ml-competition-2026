@@ -1,0 +1,154 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Interactive Machine Learning and Mathematics Learning Platform">
+  <title>AI & Mathematics | ML Competition 2026</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">AI <span>&</span> Mathematics</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#foundations">Foundations</a>
+    <a href="#algorithms">Algorithms</a>
+    <a href="#labs">Interactive Labs</a>
+    <a href="#quiz">Assessment</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tag">MATH 461 • MACHINE LEARNING • 2026</p>
+    <h1>From Mathematical Knowledge to <span>Interactive Digital Artifacts</span></h1>
+    <p class="hero-description">
+      Explore machine learning through mathematics, visualizations,
+      computational experiments, simulations and real-world applications.
+    </p>
+    <a href="#foundations" class="primary-btn">Start Exploring →</a>
+  </div>
+  <div class="hero-card">
+    <div class="circle">ML</div>
+    <h3>Mathematics + AI</h3>
+    <p>Learn • Visualize • Experiment • Build</p>
+    <div class="stats">
+      <div><strong>19</strong><small>Topics</small></div>
+      <div><strong>5</strong><small>Learning areas</small></div>
+      <div><strong>∞</strong><small>Possibilities</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="foundations">
+  <p class="eyebrow">START HERE</p>
+  <h2>Machine Learning Foundations</h2>
+  <p class="section-intro">Understand the mathematical ideas behind intelligent systems.</p>
+  <div class="grid" id="foundationCards"></div>
+</section>
+
+<section class="section dark-section" id="algorithms">
+  <p class="eyebrow">CORE CONCEPTS</p>
+  <h2>Machine Learning Algorithms</h2>
+  <p class="section-intro">Explore supervised and unsupervised learning methods.</p>
+  <div class="grid" id="algorithmCards"></div>
+</section>
+
+<section class="section" id="labs">
+  <p class="eyebrow">LEARN BY DOING</p>
+  <h2>Interactive Machine Learning Lab</h2>
+  <div class="lab-grid">
+
+    <div class="lab-card">
+      <h3>1. Linear Regression</h3>
+      <p>Change the data noise and observe how the model fits.</p>
+      <label>Noise level: <span id="noiseValue">20</span></label>
+      <input type="range" id="noise" min="0" max="100" value="20">
+      <canvas id="regressionCanvas" width="500" height="280"></canvas>
+      <button onclick="drawRegression()">Run Simulation</button>
+      <p id="regressionResult" class="result">Adjust the slider to experiment.</p>
+    </div>
+
+    <div class="lab-card">
+      <h3>2. K-Means Clustering</h3>
+      <p>Change the number of clusters and explore grouping.</p>
+      <label>Clusters: <span id="kValue">3</span></label>
+      <input type="range" id="clusters" min="2" max="6" value="3">
+      <canvas id="clusterCanvas" width="500" height="280"></canvas>
+      <button onclick="drawClusters()">Run Clustering</button>
+      <p id="clusterResult" class="result">Try different cluster counts.</p>
+    </div>
+
+    <div class="lab-card">
+      <h3>3. K-Nearest Neighbors</h3>
+      <p>Explore how the value of K changes classification.</p>
+      <label>K value: <span id="knnValue">3</span></label>
+      <input type="range" id="knn" min="1" max="9" step="2" value="3">
+      <div class="knn-demo">
+        <div class="dot blue"></div> Class A
+        <div class="dot pink"></div> Class B
+      </div>
+      <button onclick="runKNN()">Classify New Point</button>
+      <p id="knnResult" class="result">Click to run a simple demonstration.</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section project-section">
+  <p class="eyebrow">MATHEMATICS IN ACTION</p>
+  <h2>Real-World Applications</h2>
+  <div class="grid">
+    <article class="info-card">
+      <span>🏦</span>
+      <h3>Bank Cash Demand Forecasting</h3>
+      <p>Use historical data and forecasting models to estimate future branch cash demand.</p>
+    </article>
+    <article class="info-card">
+      <span>🥛</span>
+      <h3>Expiry Waste Risk Prediction</h3>
+      <p>Explore how machine learning can help identify products at risk of expiry.</p>
+    </article>
+    <article class="info-card">
+      <span>🧑‍💻</span>
+      <h3>Data Science Applications</h3>
+      <p>Discover how mathematical models support practical decision-making.</p>
+    </article>
+  </div>
+</section>
+
+<section class="section quiz-section" id="quiz">
+  <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+  <h2>Assessment Centre</h2>
+  <div class="quiz-card">
+    <h3 id="question">What is the main goal of supervised learning?</h3>
+    <div id="answers"></div>
+    <p id="quizFeedback" class="result"></p>
+    <button onclick="nextQuestion()">Next Question →</button>
+    <p id="quizProgress">Question 1</p>
+  </div>
+</section>
+
+<section class="section about-section">
+  <h2>About This Learning Platform</h2>
+  <p>
+    This educational website connects mathematical knowledge with
+    interactive machine learning experiments. It is designed to support
+    conceptual understanding, computational thinking and practical learning.
+  </p>
+  <p><strong>Course:</strong> MATH 461 – Machine Learning</p>
+  <p><strong>Competition:</strong> Machine Learning Website Competition 2026</p>
+</section>
+
+<footer>
+  <h3>AI & Mathematics</h3>
+  <p>From mathematical knowledge to interactive digital artifacts.</p>
+  <p>Educational project • 2026</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
